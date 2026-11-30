@@ -48,7 +48,7 @@ jobs:
       - name: Monorepo Tagged Split of ${{ matrix.package }}
         uses: moderntribe/monorepo-split-github-action@4.0.3
         env:
-          GITHUB_TOKEN: ${{ secrets.TR1B0T_TRIBE_LIBS_MONOREPO_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GH_BOT_TOKEN }}
         with:
           tag: ${GITHUB_REF#refs/tags/}
           package_directory: 'src/${{ matrix.package.directory }}'
