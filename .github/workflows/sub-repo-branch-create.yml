@@ -43,7 +43,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: ${{ env.org }}/${{ matrix.package }}
-          token: ${{ secrets.TR1B0T_TRIBE_LIBS_MONOREPO_TOKEN }}
+          token: ${{ secrets.GH_BOT_TOKEN }}
           fetch-depth: 0
 
       - name: Create branch
